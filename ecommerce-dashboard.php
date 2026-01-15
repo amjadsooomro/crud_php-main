@@ -1,3 +1,17 @@
+
+<?php
+
+
+session_start();
+
+if (!isset($_SESSION['user_id'])) {
+    header("Location: login.php");
+    exit;
+}
+?>
+
+
+
 <!DOCTYPE html>
 <html lang="en">
 <!-- dir="rtl"-->
@@ -733,10 +747,13 @@
                                         </figure>
                                     </div>
                                     <!-- welcome section -->
-                                    <div class="col mb-3 mb-lg-4">
-                                        <h3 class="text-theme-1 fw-normal mb-0">Welcome,</h3>
-                                        <h1 class="fw-bold text-theme-accent-1 mb-0">Adminuiuxer</h1>
-                                    </div>
+<div class="col mb-3 mb-lg-4">
+    <h3 class="text-theme-1 fw-normal mb-0">Welcome,</h3>
+    <h1 class="fw-bold text-theme-accent-1 mb-0">
+        <?= htmlspecialchars($_SESSION['user_name']) ?>  
+    </h1>
+</div>
+
                                     <!-- summary-->
                                     <div class="col-auto mb-3 mb-lg-4">
                                         <div class="row gx-3 align-items-center">

@@ -5,27 +5,37 @@ require_once 'db_conn.php'; // Database connection
 $error = '';
 $success = false;
 
-if(isset($_POST['login'])){
-    $email = trim($_POST['emailadd']);
+if (isset($_POST['login'])) {
+
+    $email    = trim($_POST['emailadd']);
     $password = trim($_POST['passwd']);
 
-    if(empty($email) || empty($password)){
+    if (empty($email) || empty($password)) {
         $error = "All fields are required.";
     } else {
+        // Fetch user with role
         $sql = "SELECT * FROM users WHERE email='$email' AND password='$password' LIMIT 1";
         $result = mysqli_query($conn, $sql);
 
-        if($result && mysqli_num_rows($result) == 1){
-            $user = mysqli_fetch_assoc($result);
-            $_SESSION['user_id'] = $user['id'];
-            $_SESSION['user_name'] = $user['first_name'];
-            $success = true;
-        } else {
-            $error = "Invalid email or password.";
-        }
+       if ($result && mysqli_num_rows($result) == 1) {
+    $user = mysqli_fetch_assoc($result);
+
+    $_SESSION['user_id']   = $user['id'];
+    $_SESSION['user_name'] = $user['first_name'];
+    $_SESSION['role']      = $user['role'];
+
+    // Redirect after login
+    if ($user['role'] == 'admin') {
+        header("Location: ecommerce-dashboard.php");
+    } else {
+        header("Location: ecommerce-dashboard.php");
+    }
+    exit;
+}
     }
 }
 ?>
+
 
 <!DOCTYPE html>
 <html lang="en">

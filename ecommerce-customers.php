@@ -2,7 +2,7 @@
 <html lang="en">
 <!-- dir="rtl"-->
 
-<!-- Mirrored from www.adminuiux.com/adminuiux/ecommerce-uiux/ecommerce-customers.html by HTTrack Website Copier/3.x [XR&CO'2014], Mon, 05 Jan 2026 08:47:18 GMT -->
+<!-- Mirrored from www.adminuiux.com/adminuiux/ecommerce-uiux/ecommerce-customers.php by HTTrack Website Copier/3.x [XR&CO'2014], Mon, 05 Jan 2026 08:47:18 GMT -->
 <head>
     <!-- Required meta tags  -->
     <meta charset="utf-8">
@@ -64,7 +64,7 @@
                 <i class="sidebar-svg" data-feather="menu"></i>
             </button>
             <!-- logo -->
-            <a class="navbar-brand" href="ecommerce-dashboard.html">
+            <a class="navbar-brand" href="ecommerce-dashboard.php">
                 <img data-bs-img="light" src="assets/img/logo-light.svg" alt="">
                 <img data-bs-img="dark" src="assets/img/logo.svg" alt="">
                 <div class="">
@@ -206,11 +206,11 @@
                             </div>
                         </div>
                         <div class="px-2">
-                            <div><a class="dropdown-item" href="ecommerce-profile.html"><i data-feather="user" class="avatar avatar-18 me-1"></i> My
+                            <div><a class="dropdown-item" href="ecommerce-profile.php"><i data-feather="user" class="avatar avatar-18 me-1"></i> My
                                     Profile</a>
                             </div>
                             <div>
-                                <a class="dropdown-item" href="ecommerce-dashboard.html">
+                                <a class="dropdown-item" href="ecommerce-dashboard.php">
                                     <div class="row g-0">
                                         <div class="col align-self-center"><i data-feather="layout" class="avatar avatar-18 me-1"></i>
                                             My Dashboard
@@ -233,12 +233,12 @@
                                 </a>
                             </div>
                             <div>
-                                <a class="dropdown-item" href="ecommerce-finance-billing.html">
+                                <a class="dropdown-item" href="ecommerce-finance-billing.php">
                                     <i data-feather="dollar-sign" class="avatar avatar-18 me-1"></i> Earning
                                 </a>
                             </div>
                             <div>
-                                <a class="dropdown-item" href="ecommerce-mysubscription.html">
+                                <a class="dropdown-item" href="ecommerce-mysubscription.php">
                                     <div class="row">
                                         <div class="col"><i data-feather="gift" class="avatar avatar-18 me-1"></i> Subscription</div>
                                         <div class="col-auto">
@@ -264,12 +264,12 @@
                                 </div>
                             </div>
                             <div>
-                                <a class="dropdown-item" href="ecommerce-settings.html">
+                                <a class="dropdown-item" href="ecommerce-settings.php">
                                     <i data-feather="settings" class="avatar avatar-18 me-1"></i> Account Setting
                                 </a>
                             </div>
                             <div>
-                                <a class="dropdown-item theme-red" href="ecommerce-login.html">
+                                <a class="dropdown-item theme-red" href="ecommerce-login.php">
                                     <i data-feather="power" class="avatar avatar-18 me-1"></i> Logout
                                 </a>
                             </div>
@@ -428,17 +428,17 @@
                         <h6 class="text-white">Results in Products (3)</h6>
                     </div>
                     <div class="col-auto">
-                        <a href="ecommerce-products.html" class="btn btn-sm btn-link text-white">View All</a>
+                        <a href="ecommerce-products.php" class="btn btn-sm btn-link text-white">View All</a>
                     </div>
                 </div>
                 <div class="row gx-3">
                     <div class="col-12 col-md-6 col-lg-4">
                         <div class="card adminuiux-card mb-3 mb-lg-4">
-                            <a href="ecommerce-product-details.html" class="rounded coverimg height-150 mb-2 m-1">
+                            <a href="ecommerce-product-details.php" class="rounded coverimg height-150 mb-2 m-1">
                                 <img src="assets/img/ecommerce/image-5.jpg" alt="">
                             </a>
                             <div class="card-body pt-1">
-                                <a href="ecommerce-product-details.html" class="style-none">
+                                <a href="ecommerce-product-details.php" class="style-none">
                                     <h6 class="text-theme-1 text-truncated mb-2">Bracelet Woman Platinum</h6>
                                 </a>
                                 <div class="row gx-3 align-items-center mb-3">
@@ -458,7 +458,7 @@
                                         <p class="small text-secondary">In 36 wishlist</p>
                                     </div>
                                     <div class="col-auto">
-                                        <a href="ecommerce-product-details.html" class="btn btn-square btn-link"><i class="bi bi-arrow-right"></i></a>
+                                        <a href="ecommerce-product-details.php" class="btn btn-square btn-link"><i class="bi bi-arrow-right"></i></a>
                                     </div>
                                 </div>
                             </div>
@@ -466,11 +466,11 @@
                     </div>
                     <div class="col-12 col-md-6 col-lg-4">
                         <div class="card adminuiux-card mb-3 mb-lg-4">
-                            <a href="ecommerce-product-details.html" class="rounded coverimg height-150 mb-2 m-1">
+                            <a href="ecommerce-product-details.php" class="rounded coverimg height-150 mb-2 m-1">
                                 <img src="assets/img/ecommerce/image-6.jpg" alt="">
                             </a>
                             <div class="card-body pt-1">
-                                <a href="ecommerce-product-details.html" class="style-none">
+                                <a href="ecommerce-product-details.php" class="style-none">
                                     <h6 class="text-theme-1 text-truncated mb-2">Sofa single coco color</h6>
                                 </a>
                                 <div class="row gx-3 align-items-center mb-3">
@@ -490,7 +490,7 @@
                                         <p class="small text-secondary">In 2 wishlist</p>
                                     </div>
                                     <div class="col-auto">
-                                        <a href="ecommerce-product-details.html" class="btn btn-square btn-link"><i class="bi bi-arrow-right"></i></a>
+                                        <a href="ecommerce-product-details.php" class="btn btn-square btn-link"><i class="bi bi-arrow-right"></i></a>
                                     </div>
                                 </div>
                             </div>
@@ -498,11 +498,11 @@
                     </div>
                     <div class="col-12 col-md-6 col-lg-4">
                         <div class="card adminuiux-card mb-3 mb-lg-4">
-                            <a href="ecommerce-product-details.html" class="rounded coverimg height-150 mb-2 m-1">
+                            <a href="ecommerce-product-details.php" class="rounded coverimg height-150 mb-2 m-1">
                                 <img src="assets/img/ecommerce/image-7.jpg" alt="">
                             </a>
                             <div class="card-body pt-1">
-                                <a href="ecommerce-product-details.html" class="style-none">
+                                <a href="ecommerce-product-details.php" class="style-none">
                                     <h6 class="text-theme-1 text-truncated mb-2">Shine Nails Hiclon</h6>
                                 </a>
                                 <div class="row gx-3 align-items-center mb-3">
@@ -522,7 +522,7 @@
                                         <p class="small text-secondary">In 21 wishlist</p>
                                     </div>
                                     <div class="col-auto">
-                                        <a href="ecommerce-product-details.html" class="btn btn-square btn-link"><i class="bi bi-arrow-right"></i></a>
+                                        <a href="ecommerce-product-details.php" class="btn btn-square btn-link"><i class="bi bi-arrow-right"></i></a>
                                     </div>
                                 </div>
                             </div>
@@ -548,7 +548,7 @@
         <ul class="nav flex-column menu-active-line mt-3">
             <!-- ecommerce sidebar -->
             <li class="nav-item">
-                <a href="ecommerce-dashboard.html" class="nav-link">
+                <a href="ecommerce-dashboard.php" class="nav-link">
                     <i class="menu-icon bi bi-columns-gap"></i>
                     <span class="menu-name">Dashboard</span>
                 </a>
@@ -560,19 +560,19 @@
                 </a>
                 <div class="dropdown-menu">
                     <div class="nav-item">
-                        <a href="ecommerce-orders.html" class="nav-link">
+                        <a href="ecommerce-orders.php" class="nav-link">
                             <i class="menu-icon bi bi-luggage"></i>
                             <span class="menu-name">All Orders</span>
                         </a>
                     </div>
                     <div class="nav-item">
-                        <a href="ecommerce-order-details.html" class="nav-link">
+                        <a href="ecommerce-order-details.php" class="nav-link">
                             <i class="menu-icon bi bi-basket"></i>
                             <span class="menu-name">Order Details</span>
                         </a>
                     </div>
                     <div class="nav-item">
-                        <a href="ecommerce-order-completed.html" class="nav-link">
+                        <a href="ecommerce-order-completed.php" class="nav-link">
                             <i class="menu-icon bi bi-cart-check"></i>
                             <span class="menu-name">Completed Orders</span>
                         </a>
@@ -580,13 +580,13 @@
                 </div>
             </li>
             <li class="nav-item">
-                <a href="ecommerce-customers.html" class="nav-link">
+                <a href="ecommerce-customers.php" class="nav-link">
                     <i class="menu-icon bi bi-people"></i>
                     <span class="menu-name">Customers</span>
                 </a>
             </li>
             <li class="nav-item">
-                <a href="ecommerce-products.html" class="nav-link">
+                <a href="ecommerce-products.php" class="nav-link">
                     <i class="menu-icon bi bi-boxes"></i>
                     <span class="menu-name">Products</span>
                 </a>
@@ -598,19 +598,19 @@
                 </a>
                 <div class="dropdown-menu">
                     <div class="nav-item">
-                        <a href="ecommerce-finance-billing.html" class="nav-link">
+                        <a href="ecommerce-finance-billing.php" class="nav-link">
                             <i class="menu-icon bi bi-receipt-cutoff"></i>
                             <span class="menu-name">Billing</span>
                         </a>
                     </div>
                     <div class="nav-item">
-                        <a href="ecommerce-finance-invoices.html" class="nav-link">
+                        <a href="ecommerce-finance-invoices.php" class="nav-link">
                             <i class="menu-icon bi bi-receipt"></i>
                             <span class="menu-name">Invoices</span>
                         </a>
                     </div>
                     <div class="nav-item">
-                        <a href="ecommerce-finance-discounts.html" class="nav-link">
+                        <a href="ecommerce-finance-discounts.php" class="nav-link">
                             <i class="menu-icon bi bi-tags"></i>
                             <span class="menu-name">Discount</span>
                         </a>
@@ -618,13 +618,13 @@
                 </div>
             </li>
             <li class="nav-item">
-                <a href="ecommerce-integration.html" class="nav-link">
+                <a href="ecommerce-integration.php" class="nav-link">
                     <i class="menu-icon bi bi-gear-wide-connected"></i>
                     <span class="menu-name">Integrations</span>
                 </a>
             </li>
             <li class="nav-item">
-                <a href="ecommerce-settings.html" class="nav-link">
+                <a href="ecommerce-settings.php" class="nav-link">
                     <i class="menu-icon" data-feather="settings"></i>
                     <span class="menu-name">Settings</span>
                 </a>
@@ -636,20 +636,20 @@
         <ul class="nav flex-column menu-active-line mt-3">
 
             <li class="nav-item">
-                <a href="ecommerce-pages.html" class="nav-link">
+                <a href="ecommerce-pages.php" class="nav-link">
                     <i class="menu-icon bi bi-layers"></i>
                     <span class="menu-name">Pages</span>
                     <span class="badge text-bg-primary mx-2">45+</span>
                 </a>
             </li>
             <li class="nav-item">
-                <a href="ecommerce-personalization.html" class="nav-link">
+                <a href="ecommerce-personalization.php" class="nav-link">
                     <i class="menu-icon bi bi-palette h4"></i>
                     <span class="menu-name">Personalize <small class="fs-14 bi bi-heart-fill text-danger"></small></span>
                 </a>
             </li>
             <li class="nav-item">
-                <a class="nav-link" href="components.html">
+                <a class="nav-link" href="components.php">
                     <i class="menu-icon bi bi-cpu"></i>
                     <span class="menu-name">Components</span>
                 </a>
@@ -670,26 +670,26 @@
                     <div class="progress height-dynamic bg-white-opacity mb-2" role="progressbar" aria-label="Basic example" aria-valuenow="0" aria-valuemin="0" aria-valuemax="100" style="--h-dynamic:5px">
                         <div class="progress-bar progress-bar-striped progress-bar-animated bg-warning" style="width: 45%"></div>
                     </div>
-                    <a href="ecommerce-subscription-upgrade.html" class="btn btn-sm btn-accent">Upgrade <i class="bi bi-arrow-right"></i></a>
+                    <a href="ecommerce-subscription-upgrade.php" class="btn btn-sm btn-accent">Upgrade <i class="bi bi-arrow-right"></i></a>
                 </div>
             </div>
             <div class="card adminuiux-card shadow-sm border-0">
                 <div class="card-body p-2">
                     <div class="row gx-2">
                         <div class="col-12 d-flex justify-content-between">
-                            <a href="ecommerce-product-add.html" class="btn btn-square btn-link">
+                            <a href="ecommerce-product-add.php" class="btn btn-square btn-link">
                                 <span class="position-relative">
                                     <i data-feather="package"></i>
                                     <span class="position-absolute top-0 start-100 translate-middle p-1 bg-warning rounded-circle"><span class="visually-hidden">New alerts</span> </span></span>
                             </a>
-                            <a href="ecommerce-calendar.html" class="btn btn-square btn-link"><span class="position-relative">
+                            <a href="ecommerce-calendar.php" class="btn btn-square btn-link"><span class="position-relative">
                                     <i data-feather="calendar"></i>
                                     <span class="position-absolute top-0 start-100 translate-middle p-1 bg-danger rounded-circle"><span class="visually-hidden">New alerts</span> </span></span>
                             </a>
-                            <a href="ecommerce-inbox.html" class="btn btn-square btn-link">
+                            <a href="ecommerce-inbox.php" class="btn btn-square btn-link">
                                 <i data-feather="inbox"></i>
                             </a>
-                            <a href="ecommerce-help-center.html" class="btn btn-square btn-link">
+                            <a href="ecommerce-help-center.php" class="btn btn-square btn-link">
                                 <i data-feather="help-circle"></i>
                             </a>
                         </div>
@@ -706,7 +706,7 @@
                                     <div class="col col-sm mb-3 mb-md-0">
                                         <nav aria-label="breadcrumb" class="mb-1">
                                             <ol class="breadcrumb mb-0">
-                                                <li class="breadcrumb-item bi"><a href="ecommerce-dashboard.html"><i class="bi bi-house-door"></i> Dashboard</a></li>
+                                                <li class="breadcrumb-item bi"><a href="ecommerce-dashboard.php"><i class="bi bi-house-door"></i> Dashboard</a></li>
                                                 <li class="breadcrumb-item active bi" aria-current="page">Customers</li>
                                             </ol>
                                         </nav>
@@ -721,7 +721,7 @@
                                         </div>
                                     </div>
                                     <div class="col-auto mb-3 mb-md-0">
-                                        <a href="ecommerce-customer-edit.html" class="btn btn-square btn-theme"><i class="bi bi-pencil"></i> Add</a>
+                                        <a href="ecommerce-customer-edit.php" class="btn btn-square btn-theme"><i class="bi bi-pencil"></i> Add</a>
                                     </div>
                                 </div>
                             </div>
@@ -908,7 +908,7 @@
                                             </thead>
                                             <tbody>
                                                 <tr>
-                                                    <td><a href="ecommerce-customer-details.html" class="style-none">#ODR115560</a></td>
+                                                    <td><a href="ecommerce-customer-details.php" class="style-none">#ODR115560</a></td>
                                                     <td>
                                                         <div class="row gx-3 align-items-center flex-nowrap">
                                                             <div class="col-auto">
@@ -940,13 +940,13 @@
                                                     </td>
                                                     <td>
                                                         <button class="btn btn-square btn-link" type="button" data-bs-toggle="offcanvas" data-bs-target="#view-customer"><i class="bi bi-eye"></i></button>
-                                                        <a href="ecommerce-customer-edit.html" class="btn btn-square btn-link theme-blue"><i class="bi bi-pencil"></i></a>
+                                                        <a href="ecommerce-customer-edit.php" class="btn btn-square btn-link theme-blue"><i class="bi bi-pencil"></i></a>
                                                         <button class="btn btn-square btn-link theme-red"><i class="bi bi-trash"></i></button>
                                                     </td>
                                                 </tr>
 
                                                 <tr>
-                                                    <td><a href="ecommerce-customer-details.html" class="style-none">#ODR115560</a></td>
+                                                    <td><a href="ecommerce-customer-details.php" class="style-none">#ODR115560</a></td>
                                                     <td>
                                                         <div class="row gx-3 align-items-center flex-nowrap">
                                                             <div class="col-auto">
@@ -978,13 +978,13 @@
                                                     </td>
                                                     <td>
                                                         <button class="btn btn-square btn-link" type="button" data-bs-toggle="offcanvas" data-bs-target="#view-customer"><i class="bi bi-eye"></i></button>
-                                                        <a href="ecommerce-customer-edit.html" class="btn btn-square btn-link theme-blue"><i class="bi bi-pencil"></i></a>
+                                                        <a href="ecommerce-customer-edit.php" class="btn btn-square btn-link theme-blue"><i class="bi bi-pencil"></i></a>
                                                         <button class="btn btn-square btn-link theme-red"><i class="bi bi-trash"></i></button>
                                                     </td>
                                                 </tr>
 
                                                 <tr>
-                                                    <td><a href="ecommerce-customer-details.html" class="style-none">#ODR115958</a></td>
+                                                    <td><a href="ecommerce-customer-details.php" class="style-none">#ODR115958</a></td>
                                                     <td>
                                                         <div class="row gx-3 align-items-center flex-nowrap">
                                                             <div class="col-auto">
@@ -1016,13 +1016,13 @@
                                                     </td>
                                                     <td>
                                                         <button class="btn btn-square btn-link" type="button" data-bs-toggle="offcanvas" data-bs-target="#view-customer"><i class="bi bi-eye"></i></button>
-                                                        <a href="ecommerce-customer-edit.html" class="btn btn-square btn-link theme-blue"><i class="bi bi-pencil"></i></a>
+                                                        <a href="ecommerce-customer-edit.php" class="btn btn-square btn-link theme-blue"><i class="bi bi-pencil"></i></a>
                                                         <button class="btn btn-square btn-link theme-red"><i class="bi bi-trash"></i></button>
                                                     </td>
                                                 </tr>
 
                                                 <tr>
-                                                    <td><a href="ecommerce-customer-details.html" class="style-none">#ODR115956</a></td>
+                                                    <td><a href="ecommerce-customer-details.php" class="style-none">#ODR115956</a></td>
                                                     <td>
                                                         <div class="row gx-3 align-items-center flex-nowrap">
                                                             <div class="col-auto">
@@ -1054,7 +1054,7 @@
                                                     </td>
                                                     <td>
                                                         <button class="btn btn-square btn-link" type="button" data-bs-toggle="offcanvas" data-bs-target="#view-customer"><i class="bi bi-eye"></i></button>
-                                                        <a href="ecommerce-customer-edit.html" class="btn btn-square btn-link theme-blue"><i class="bi bi-pencil"></i></a>
+                                                        <a href="ecommerce-customer-edit.php" class="btn btn-square btn-link theme-blue"><i class="bi bi-pencil"></i></a>
                                                         <button class="btn btn-square btn-link theme-red"><i class="bi bi-trash"></i></button>
                                                     </td>
                                                 </tr>
@@ -1092,12 +1092,12 @@
                                                     </td>
                                                     <td>
                                                         <button class="btn btn-square btn-link" type="button" data-bs-toggle="offcanvas" data-bs-target="#view-customer"><i class="bi bi-eye"></i></button>
-                                                        <a href="ecommerce-customer-edit.html" class="btn btn-square btn-link theme-blue"><i class="bi bi-pencil"></i></a>
+                                                        <a href="ecommerce-customer-edit.php" class="btn btn-square btn-link theme-blue"><i class="bi bi-pencil"></i></a>
                                                         <button class="btn btn-square btn-link theme-red"><i class="bi bi-trash"></i></button>
                                                     </td>
                                                 </tr>
                                                 <tr>
-                                                    <td><a href="ecommerce-customer-details.html" class="style-none">#ODR115958</a></td>
+                                                    <td><a href="ecommerce-customer-details.php" class="style-none">#ODR115958</a></td>
                                                     <td>
                                                         <div class="row gx-3 align-items-center flex-nowrap">
                                                             <div class="col-auto">
@@ -1129,7 +1129,7 @@
                                                     </td>
                                                     <td>
                                                         <button class="btn btn-square btn-link" type="button" data-bs-toggle="offcanvas" data-bs-target="#view-customer"><i class="bi bi-eye"></i></button>
-                                                        <a href="ecommerce-customer-edit.html" class="btn btn-square btn-link theme-blue"><i class="bi bi-pencil"></i></a>
+                                                        <a href="ecommerce-customer-edit.php" class="btn btn-square btn-link theme-blue"><i class="bi bi-pencil"></i></a>
                                                         <button class="btn btn-square btn-link theme-red"><i class="bi bi-trash"></i></button>
                                                     </td>
                                                 </tr>
@@ -1167,7 +1167,7 @@
                                                     </td>
                                                     <td>
                                                         <button class="btn btn-square btn-link" type="button" data-bs-toggle="offcanvas" data-bs-target="#view-customer"><i class="bi bi-eye"></i></button>
-                                                        <a href="ecommerce-customer-edit.html" class="btn btn-square btn-link theme-blue"><i class="bi bi-pencil"></i></a>
+                                                        <a href="ecommerce-customer-edit.php" class="btn btn-square btn-link theme-blue"><i class="bi bi-pencil"></i></a>
                                                         <button class="btn btn-square btn-link theme-red"><i class="bi bi-trash"></i></button>
                                                     </td>
                                                 </tr>
@@ -1196,7 +1196,7 @@
                                 </figure>
                             </div>
                             <div class="col-12">
-                                <a href="ecommerce-customer-details.html" class="style-none">
+                                <a href="ecommerce-customer-details.php" class="style-none">
                                     <h5 class="text-center">John Doe <i class="bi bi-box-arrow-in-up-right fs-14"></i></h5>
                                 </a>
                                 <p class="text-theme-1 theme-yellow text-center mb-3"><i class="bi bi-star-fill"></i> Prime VIP</p>
@@ -1215,7 +1215,7 @@
                         <!-- order items-->
                         <h6 class="mb-3">Orders (2 Items)</h6>
                         <div class="list-group mb-3 mb-lg-4">
-                            <a href="ecommerce-order-details.html" class="list-group-item list-group-action px-2">
+                            <a href="ecommerce-order-details.php" class="list-group-item list-group-action px-2">
                                 <!-- order status -->
                                 <div class="row gx-3 align-items-center mb-3">
                                     <div class="col">
@@ -1254,7 +1254,7 @@
                                     </div>
                                 </div>
                             </a>
-                            <a href="ecommerce-order-completed.html" class="list-group-item px-2">
+                            <a href="ecommerce-order-completed.php" class="list-group-item px-2">
                                 <div class="row gx-3 align-items-center mb-3">
                                     <div class="col">
                                         <span class="badge badge-light text-bg-theme-1 theme-grey">Completed</span>
@@ -1551,7 +1551,7 @@
                         </figure>
                     </div>
                     <div class="col">
-                        <p class="small mb-2"><a href="ecommerce-profile.html">Alex Smith</a>, <a href="ecommerce-profile.html">John McMillan</a> and <span class="fw-medium">36 others</span> are also ordered from same website</p>
+                        <p class="small mb-2"><a href="ecommerce-profile.php">Alex Smith</a>, <a href="ecommerce-profile.php">John McMillan</a> and <span class="fw-medium">36 others</span> are also ordered from same website</p>
 
                         <div class="row gx-3 gx-lg-4 align-items-center">
                             <div class="col">
@@ -1574,7 +1574,7 @@
                         </figure>
                     </div>
                     <div class="col">
-                        <p class="small mb-2"><a href="ecommerce-profile.html">Jack Mario</a> commented: "This one is most usable design with great user experience. w..."</p>
+                        <p class="small mb-2"><a href="ecommerce-profile.php">Jack Mario</a> commented: "This one is most usable design with great user experience. w..."</p>
 
                         <div class="row gx-3 gx-lg-4 align-items-center">
                             <div class="col">
@@ -1596,7 +1596,7 @@
                     </figure>
                 </div>
                 <div class="col">
-                    <p class="small mb-2">Your subscription going to expire soon. Please <a href="ecommerce-subscription.html">upgrade</a> to get service interrupt free.</p>
+                    <p class="small mb-2">Your subscription going to expire soon. Please <a href="ecommerce-subscription.php">upgrade</a> to get service interrupt free.</p>
 
                     <div class="row gx-3 gx-lg-4 align-items-center">
                         <div class="col">
@@ -1618,7 +1618,7 @@
                         </figure>
                     </div>
                     <div class="col ps-0">
-                        <p class="small mb-2"><a href="ecommerce-invoices.html">Roberto Carlos</a> has requested to send $120.00 money.</p>
+                        <p class="small mb-2"><a href="ecommerce-invoices.php">Roberto Carlos</a> has requested to send $120.00 money.</p>
 
                         <div class="row gx-3 gx-lg-4 align-items-center">
                             <div class="col">
@@ -1679,7 +1679,7 @@
                         </figure>
                     </div>
                     <div class="col ps-0">
-                        <p class="small mb-2"><a href="profile.html">The AdminUIUX</a> commented: "Thank you so much for this deep view at Adminuiux..."</p>
+                        <p class="small mb-2"><a href="profile.php">The AdminUIUX</a> commented: "Thank you so much for this deep view at Adminuiux..."</p>
 
                         <div class="row gx-3 gx-lg-4 align-items-center">
                             <div class="col">
@@ -1895,7 +1895,7 @@
             </div>
         </div>
         <div class="text-center mb-3">
-            <a href="ecommerce-personalization.html" class="btn btn-sm btn-outline-theme">More options <i class="bi bi-arrow-right-short"></i></a>
+            <a href="ecommerce-personalization.php" class="btn btn-sm btn-outline-theme">More options <i class="bi bi-arrow-right-short"></i></a>
         </div>
     </div>
 </div>
@@ -1906,11 +1906,11 @@
             <div class="col-12 col-md col-lg py-2"><span class="small">Copyright @2024, Creatively designed by <a href="https://adminuiux.com/" target="_blank">eCommuiux - Adminuiux</a> on Earth ❤️</span></div>
             <div class="col-12 col-md-auto col-lg-auto align-self-center">
                 <ul class="nav small">
-                    <li class="nav-item"><a class="nav-link" href="help-center.html">Help</a></li>
+                    <li class="nav-item"><a class="nav-link" href="help-center.php">Help</a></li>
                     <li class="nav-item">|</li>
-                    <li class="nav-item"><a class="nav-link" href="terms-of-use.html">Terms of Use</a></li>
+                    <li class="nav-item"><a class="nav-link" href="terms-of-use.php">Terms of Use</a></li>
                     <li class="nav-item">|</li>
-                    <li class="nav-item"><a class="nav-link" href="privacy-policy.html">Privacy Policy</a></li>
+                    <li class="nav-item"><a class="nav-link" href="privacy-policy.php">Privacy Policy</a></li>
                 </ul>
             </div>
         </div>
@@ -1929,5 +1929,5 @@
     </body>
 
 
-<!-- Mirrored from www.adminuiux.com/adminuiux/ecommerce-uiux/ecommerce-customers.html by HTTrack Website Copier/3.x [XR&CO'2014], Mon, 05 Jan 2026 08:47:18 GMT -->
+<!-- Mirrored from www.adminuiux.com/adminuiux/ecommerce-uiux/ecommerce-customers.php by HTTrack Website Copier/3.x [XR&CO'2014], Mon, 05 Jan 2026 08:47:18 GMT -->
 </html>

@@ -2,11 +2,12 @@
 include "db_conn.php";
 
 // Initialize variables
-$error = "";
+$error   = "";
 $success = "";
 
 // Check if form submitted
 if (isset($_POST['submit'])) {
+
     $fname  = $_POST['namef'];
     $lname  = $_POST['namel'];
     $email  = $_POST['emailadd'];
@@ -15,12 +16,15 @@ if (isset($_POST['submit'])) {
     $pass   = $_POST['checkstrength'];
     $cpass  = $_POST['passwd'];
 
+    // Role from form or default
+    $role   = isset($_POST['role']) ? $_POST['role'] : 'user';
+
     // Validate passwords
     if ($pass != $cpass) {
         $error = "Passwords do not match!";
     } else {
-        $sql = "INSERT INTO users (first_name, last_name, email, country_code, phone, password) 
-                VALUES ('$fname', '$lname', '$email', '$code', '$phone', '$pass')";
+        $sql = "INSERT INTO users (first_name, last_name, email, country_code, phone, password, role) 
+                VALUES ('$fname', '$lname', '$email', '$code', '$phone', '$pass', '$role')";
 
         if (mysqli_query($conn, $sql)) {
             $success = "Registration successful!";
@@ -31,6 +35,8 @@ if (isset($_POST['submit'])) {
 }
 
 mysqli_close($conn);
+?>
+
 ?>
 <!DOCTYPE html>
 <html lang="en">
