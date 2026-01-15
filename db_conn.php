@@ -1,6 +1,6 @@
 <?php 
 
-$conn=mysqli_connect("localhost","root","","crud_db");
+$conn=mysqli_connect("localhost","root","","blogdb");
 if($conn){
    // echo "connected!";
 }else{
